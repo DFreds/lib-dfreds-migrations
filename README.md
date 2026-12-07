@@ -31,6 +31,16 @@
     <b>Lib: DFreds Migrations</b> is a FoundryVTT module library that makes it easy to run and track migrations.
 </p>
 
+## Overview
+
+Lib: Migrations runs data migrations for a module when the shape of its stored
+data changes. You register your module, define its migrations, and call the run
+method. The library never runs migrations on its own. It keeps track of which
+migrations have succeeded, so they are not applied twice.
+
+This is a library. It does nothing on its own, so install it only if a module
+requires it.
+
 ## Features
 
 - Easily define migrations with a comprehensive API

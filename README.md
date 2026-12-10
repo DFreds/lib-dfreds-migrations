@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-    <b>Lib: DFreds Migrations</b> is a FoundryVTT module library that makes it easy to run and track migrations.
+    <b>Lib: DFreds Migrations</b> is a Foundry VTT library for running and tracking module data migrations.
 </p>
 
 ## Overview
@@ -43,8 +43,8 @@ requires it.
 
 ## Features
 
-- Easily define migrations with a comprehensive API
-- Fully typed library included in repository for Typescript projects
+- Define and track versioned data migrations through a structured API
+- Includes TypeScript type definitions in the repository
 
 ## Getting Started
 

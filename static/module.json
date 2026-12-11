@@ -1,7 +1,7 @@
 {
     "id": "lib-dfreds-migrations",
     "title": "Lib: DFreds Migrations",
-    "description": "A FoundryVTT module to make it easy to run and track migrations",
+    "description": "A Foundry VTT library for running and tracking module data migrations.",
     "version": "1.0.4",
     "compatibility": {
         "minimum": 13,
